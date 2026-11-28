@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T00:51:16.658Z",
+  "updatedAt": "2026-11-28T14:45:23.924Z",
   "pending": [
+    {
+      "id": "press-coverage:CBMisAFBVV95cUxNcWpXYnp2M2w1Rm9rQ19KVHlUb1o1ZTdHQV9SNWVrLW5MdDgydXRxeHNKa1hkZTBkSFhuLWp6YU5BNlkzdjgxZ19PRWZISGR5QlRDdlJDOTlpQjRSelFaVFU1ZXNYM05HZ3Y0dDI5bTR2a1laOVNhVjVnQ1Z6RDdpVEcweFllOXBjejMyT3hzRERZQmJwYTRWYkd0S0lObXNDdl9kc25GMWpmSzUwNXJnVA",
+      "sourceId": "press-coverage",
+      "sourceType": "press",
+      "provenance": "official",
+      "title": "How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game",
+      "description": "Digital Foundry published: \"How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game - Digital Foundry\". Reported coverage, not a first-party statement — confirm against the official sources before the confidence on this entry goes up.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWpXYnp2M2w1Rm9rQ19KVHlUb1o1ZTdHQV9SNWVrLW5MdDgydXRxeHNKa1hkZTBkSFhuLWp6YU5BNlkzdjgxZ19PRWZISGR5QlRDdlJDOTlpQjRSelFaVFU1ZXNYM05HZ3Y0dDI5bTR2a1laOVNhVjVnQ1Z6RDdpVEcweFllOXBjejMyT3hzRERZQmJwYTRWYkd0S0lObXNDdl9kc25GMWpmSzUwNXJnVA?oc=5",
+      "sourceLabel": "Digital Foundry",
+      "occurredAt": "2026-11-27T16:49:00.000Z",
+      "fields": {
+        "outlet": "Digital Foundry",
+        "headline": "How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game - Digital Foundry"
+      },
+      "detectedAt": "2026-11-28T14:45:23.924Z",
+      "firstSeenAt": "2026-11-28T14:45:23.924Z",
+      "contentHash": "f21992033fd9249c",
+      "timesSeen": 1,
+      "confidence": 0.69,
+      "corroborations": []
+    },
     {
       "id": "rockstar-site:stated-dates",
       "sourceId": "rockstar-site",
