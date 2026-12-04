@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:08:08.081Z",
+  "updatedAt": "2026-12-04T09:23:36.213Z",
   "pending": [
+    {
+      "id": "rockstar-site:stated-dates",
+      "sourceId": "rockstar-site",
+      "sourceType": "official",
+      "provenance": "official",
+      "title": "Official site now states: August 27, 2026, December 3, 2026, December 4, 2023, May 6, 2025, November 19, 2026, November 23, 2026, October 15, 2026",
+      "description": "Dates printed on the official site: August 27, 2026, December 3, 2026, December 4, 2023, May 6, 2025, November 19, 2026, November 23, 2026, October 15, 2026. A date appearing, moving or disappearing here is a first-party statement, not a rumour.",
+      "url": "https://www.rockstargames.com/VI",
+      "sourceLabel": "Official site",
+      "occurredAt": "2026-12-04T09:23:36.803Z",
+      "fields": {
+        "dates": "August 27, 2026|December 3, 2026|December 4, 2023|May 6, 2025|November 19, 2026|November 23, 2026|October 15, 2026"
+      },
+      "detectedAt": "2026-12-04T09:23:36.213Z",
+      "firstSeenAt": "2026-08-28T01:54:51.279Z",
+      "contentHash": "0b70f637998ae194",
+      "timesSeen": 12,
+      "confidence": 0.95,
+      "corroborations": []
+    },
+    {
+      "id": "press-coverage:CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00",
+      "sourceId": "press-coverage",
+      "sourceType": "press",
+      "provenance": "official",
+      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "description": "PC Gamer published: \"While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC - PC Gamer\". Reported coverage, not a first-party statement — confirm against the official sources before the confidence on this entry goes up.",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00?oc=5",
+      "sourceLabel": "PC Gamer",
+      "occurredAt": "2026-12-03T23:18:34.000Z",
+      "fields": {
+        "outlet": "PC Gamer",
+        "headline": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC - PC Gamer"
+      },
+      "detectedAt": "2026-12-04T09:23:36.213Z",
+      "firstSeenAt": "2026-12-04T09:23:36.213Z",
+      "contentHash": "b48342071da08107",
+      "timesSeen": 1,
+      "confidence": 0.69,
+      "corroborations": []
+    },
     {
       "id": "press-coverage:CBMisAFBVV95cUxNcWpXYnp2M2w1Rm9rQ19KVHlUb1o1ZTdHQV9SNWVrLW5MdDgydXRxeHNKa1hkZTBkSFhuLWp6YU5BNlkzdjgxZ19PRWZISGR5QlRDdlJDOTlpQjRSelFaVFU1ZXNYM05HZ3Y0dDI5bTR2a1laOVNhVjVnQ1Z6RDdpVEcweFllOXBjejMyT3hzRERZQmJwYTRWYkd0S0lObXNDdl9kc25GMWpmSzUwNXJnVA",
       "sourceId": "press-coverage",
@@ -21,26 +62,6 @@
       "contentHash": "f21992033fd9249c",
       "timesSeen": 1,
       "confidence": 0.69,
-      "corroborations": []
-    },
-    {
-      "id": "rockstar-site:stated-dates",
-      "sourceId": "rockstar-site",
-      "sourceType": "official",
-      "provenance": "official",
-      "title": "Official site now states: August 27, 2026, December 4, 2023, May 6, 2025, November 10, 2026, November 19, 2026, November 23, 2026, October 15, 2026",
-      "description": "Dates printed on the official site: August 27, 2026, December 4, 2023, May 6, 2025, November 10, 2026, November 19, 2026, November 23, 2026, October 15, 2026. A date appearing, moving or disappearing here is a first-party statement, not a rumour.",
-      "url": "https://www.rockstargames.com/VI",
-      "sourceLabel": "Official site",
-      "occurredAt": "2026-11-23T16:51:39.179Z",
-      "fields": {
-        "dates": "August 27, 2026|December 4, 2023|May 6, 2025|November 10, 2026|November 19, 2026|November 23, 2026|October 15, 2026"
-      },
-      "detectedAt": "2026-11-23T16:51:37.848Z",
-      "firstSeenAt": "2026-08-28T01:54:51.279Z",
-      "contentHash": "1553dfe09a4f5b28",
-      "timesSeen": 11,
-      "confidence": 0.95,
       "corroborations": []
     },
     {
