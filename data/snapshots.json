@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:23:36.213Z",
+  "updatedAt": "2026-12-04T20:05:26.293Z",
   "sources": {
     "xbox-store": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
       "status": "ok",
       "candidates": {
         "xbox-store:9P3H4968GRSM:release-date": "2409d3dbc4c33b33",
@@ -15,12 +15,12 @@
         "xbox-store:9P3H4968GRSM:0010:price": "f666b73409fa9ad7",
         "xbox-store:9NNZSNHLR63L:0010:price": "c7d50ff9f22c55e5"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 0,
-      "bodyHash": "45b15fbf11710426"
+      "bodyHash": "87c5a3c6aa5fba11"
     },
     "playstation-store": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
       "status": "ok",
       "candidates": {
         "playstation-store:EP1004-PPSA01547_00-GTAVISTANDARD001:release-date": "3b819205c17e609d",
@@ -32,12 +32,12 @@
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:platforms": "bc33753171cc1cb6",
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:publisher": "38034553550ad168"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 0,
-      "bodyHash": "c53c8c015a5dcf69"
+      "bodyHash": "e1fb71b631149788"
     },
     "rockstar-youtube": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
       "status": "ok",
       "candidates": {
         "rockstar-youtube:yt:video:qq76pQsI1iw": "3e51df6e34f80af9",
@@ -63,34 +63,34 @@
         "rockstar-youtube:yt:video:TIPlpDAsfWo": "c6c2f893785bbd8b",
         "rockstar-youtube:yt:video:YmzCydc4qOk": "19317e0e09c1dff5"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 63,
-      "bodyHash": "c7a31d7acf466927"
+      "bodyHash": "3bf22a687be2e751"
     },
     "rockstar-site": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
-      "status": "ok",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
+      "status": "unchanged",
       "candidates": {
         "rockstar-site:page-copy": "3cd730354cfdb9a2",
         "rockstar-site:stated-dates": "0b70f637998ae194"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 0,
       "bodyHash": "3e91adde5234a303"
     },
     "netflix-premiere": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
       "status": "ok",
       "candidates": {
         "netflix-premiere:listing": "a5a856b6b5417c21",
         "netflix-premiere:schedule": "4e07bf70602dbd43"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 0,
-      "bodyHash": "549c8fe883f6f386"
+      "bodyHash": "377396ab9b7308f0"
     },
     "press-coverage": {
-      "lastPolledAt": "2026-12-04T09:23:36.213Z",
+      "lastPolledAt": "2026-12-04T20:05:26.293Z",
       "status": "ok",
       "candidates": {
         "press-coverage:CBMitwFBVV95cUxNWGJpMXQ1WFNlU0dSVnBhS1loTTNQenA1ZmVyWWVlYkRBRk1ON2pwamd1Q2o5QndSSTctNVpEcWFoRGRoWkZqbXVzZFVSc2d2SWU0RzgteFV3Y2hVYWw2eWJKVTB4R2h6RUc4QVhybUs3MHpQNWZySHE5dHRTT2puLVVoVDV0NnNCdDAtRWlBQmRUeVVGSlM5NC1tUmlvOEFsZEdCckU5M1oxWmg4YnU4WDZPc1NMdGs": "20de6c9b623e90e6",
@@ -184,11 +184,12 @@
         "press-coverage:CBMiZ0FVX3lxTE9uWm5rbElzV2hwZjNaOU5QV0U5b2hvVVRsUWdCdTNDanJoWlpyZ0s2TmZmTkw3Y19rSXFGaGNibDNBaGZMNW13YzdVbk5RQmRmM3hqQlQzd2UyM1o4aTVfRmhIYWNrcVU": "22df5971bbf3886c",
         "press-coverage:CBMipwFBVV95cUxNRmVDMlZ5S2hacDBWaExmSHVwNGdtclhhbWFibllNb2ZCa212ZTNEdUxhVjdnSjhfakh2TnNBdm95cHdHeWRLTnMtNDgzbHBfVjNlMGJhLU5kSkxnSUF1UlMxWXBxR2ZZWVBGTFR3c0NzTjBiTG5zVm1yQnR2dFZxcW1UbHVjVlNCZFFaZnM1ZXJVM0E1MGNuRTRTZ1FkNTlKMnhqa0Y3UQ": "d84799cc514d5e62",
         "press-coverage:CBMisAFBVV95cUxNcWpXYnp2M2w1Rm9rQ19KVHlUb1o1ZTdHQV9SNWVrLW5MdDgydXRxeHNKa1hkZTBkSFhuLWp6YU5BNlkzdjgxZ19PRWZISGR5QlRDdlJDOTlpQjRSelFaVFU1ZXNYM05HZ3Y0dDI5bTR2a1laOVNhVjVnQ1Z6RDdpVEcweFllOXBjejMyT3hzRERZQmJwYTRWYkd0S0lObXNDdl9kc25GMWpmSzUwNXJnVA": "f21992033fd9249c",
-        "press-coverage:CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00": "b48342071da08107"
+        "press-coverage:CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00": "b48342071da08107",
+        "press-coverage:CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93": "904f7bef1489ffff"
       },
-      "polls": 353,
+      "polls": 354,
       "errors": 6,
-      "bodyHash": "5b93b4405ed49fef"
+      "bodyHash": "50ddbba0dd006600"
     }
   }
 }
