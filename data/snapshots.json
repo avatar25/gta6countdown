@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T04:52:49.188Z",
+  "updatedAt": "2026-12-06T14:53:29.907Z",
   "sources": {
     "xbox-store": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
-      "status": "unchanged",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
+      "status": "ok",
       "candidates": {
         "xbox-store:9P3H4968GRSM:release-date": "2409d3dbc4c33b33",
         "xbox-store:9P3H4968GRSM:0017:price": "4a3a30ebb39058cf",
@@ -15,12 +15,12 @@
         "xbox-store:9P3H4968GRSM:0010:price": "f666b73409fa9ad7",
         "xbox-store:9NNZSNHLR63L:0010:price": "c7d50ff9f22c55e5"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 0,
-      "bodyHash": "4ab869e5d1fea162"
+      "bodyHash": "872205620ae95c52"
     },
     "playstation-store": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
       "status": "ok",
       "candidates": {
         "playstation-store:EP1004-PPSA01547_00-GTAVISTANDARD001:release-date": "3b819205c17e609d",
@@ -32,12 +32,12 @@
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:platforms": "bc33753171cc1cb6",
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:publisher": "38034553550ad168"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 0,
-      "bodyHash": "034813aa8111953b"
+      "bodyHash": "121aa556f26c04a8"
     },
     "rockstar-youtube": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
       "status": "ok",
       "candidates": {
         "rockstar-youtube:yt:video:qq76pQsI1iw": "3e51df6e34f80af9",
@@ -63,34 +63,34 @@
         "rockstar-youtube:yt:video:TIPlpDAsfWo": "c6c2f893785bbd8b",
         "rockstar-youtube:yt:video:YmzCydc4qOk": "19317e0e09c1dff5"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 63,
-      "bodyHash": "265fd400a032b9ea"
+      "bodyHash": "43eea8a44a6cba8c"
     },
     "rockstar-site": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
       "status": "unchanged",
       "candidates": {
         "rockstar-site:page-copy": "3cd730354cfdb9a2",
         "rockstar-site:stated-dates": "0b70f637998ae194"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 0,
       "bodyHash": "3e91adde5234a303"
     },
     "netflix-premiere": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
       "status": "ok",
       "candidates": {
         "netflix-premiere:listing": "a5a856b6b5417c21",
         "netflix-premiere:schedule": "4e07bf70602dbd43"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 0,
-      "bodyHash": "3180a65ceb212e5b"
+      "bodyHash": "b428d0396369d3c8"
     },
     "press-coverage": {
-      "lastPolledAt": "2026-12-06T04:52:49.188Z",
+      "lastPolledAt": "2026-12-06T14:53:29.907Z",
       "status": "ok",
       "candidates": {
         "press-coverage:CBMitwFBVV95cUxNWGJpMXQ1WFNlU0dSVnBhS1loTTNQenA1ZmVyWWVlYkRBRk1ON2pwamd1Q2o5QndSSTctNVpEcWFoRGRoWkZqbXVzZFVSc2d2SWU0RzgteFV3Y2hVYWw2eWJKVTB4R2h6RUc4QVhybUs3MHpQNWZySHE5dHRTT2puLVVoVDV0NnNCdDAtRWlBQmRUeVVGSlM5NC1tUmlvOEFsZEdCckU5M1oxWmg4YnU4WDZPc1NMdGs": "20de6c9b623e90e6",
@@ -187,9 +187,9 @@
         "press-coverage:CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00": "b48342071da08107",
         "press-coverage:CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93": "904f7bef1489ffff"
       },
-      "polls": 358,
+      "polls": 359,
       "errors": 6,
-      "bodyHash": "a8e504c92787c6c8"
+      "bodyHash": "f3190e9b448a0a68"
     }
   }
 }
