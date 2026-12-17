@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:05:04.552Z",
+  "updatedAt": "2026-12-17T21:37:50.052Z",
   "pending": [
+    {
+      "id": "press-coverage:CBMiiAFBVV95cUxQZ1ZFcmxyVS1ZbGstLVpXZElZMExtUzZFRkF3UFdDTGZ2el80RlJkdGd1UFFJdWdONko3WTBCVFdzTFFDT0xKVm1CMnc0ZEtjOUpxbmhrZEFUX2QwaWx6SGJfU0pua0tUbWZCbUE0VkIwbzdVUEl3TXA2M1VER3M4TVBoODNyMnVK",
+      "sourceId": "press-coverage",
+      "sourceType": "press",
+      "provenance": "official",
+      "title": "\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers",
+      "description": "IGN published: \"\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers - IGN\". Reported coverage, not a first-party statement — confirm against the official sources before the confidence on this entry goes up.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1ZFcmxyVS1ZbGstLVpXZElZMExtUzZFRkF3UFdDTGZ2el80RlJkdGd1UFFJdWdONko3WTBCVFdzTFFDT0xKVm1CMnc0ZEtjOUpxbmhrZEFUX2QwaWx6SGJfU0pua0tUbWZCbUE0VkIwbzdVUEl3TXA2M1VER3M4TVBoODNyMnVK?oc=5",
+      "sourceLabel": "IGN",
+      "occurredAt": "2026-12-17T17:00:00.000Z",
+      "fields": {
+        "outlet": "IGN",
+        "headline": "\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers - IGN"
+      },
+      "detectedAt": "2026-12-17T21:37:50.052Z",
+      "firstSeenAt": "2026-12-17T21:37:50.052Z",
+      "contentHash": "efa62cd3020e48ac",
+      "timesSeen": 1,
+      "confidence": 0.69,
+      "corroborations": []
+    },
     {
       "id": "rockstar-site:stated-dates",
       "sourceId": "rockstar-site",
