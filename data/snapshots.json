@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T04:40:21.948Z",
+  "updatedAt": "2027-01-01T14:11:27.623Z",
   "sources": {
     "xbox-store": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
       "status": "unchanged",
       "candidates": {
         "xbox-store:9P3H4968GRSM:release-date": "2409d3dbc4c33b33",
@@ -15,12 +15,12 @@
         "xbox-store:9P3H4968GRSM:0010:price": "f666b73409fa9ad7",
         "xbox-store:9NNZSNHLR63L:0010:price": "c7d50ff9f22c55e5"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 0,
       "bodyHash": "037229e6409fc6af"
     },
     "playstation-store": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
       "status": "ok",
       "candidates": {
         "playstation-store:EP1004-PPSA01547_00-GTAVISTANDARD001:release-date": "3b819205c17e609d",
@@ -32,13 +32,13 @@
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:platforms": "bc33753171cc1cb6",
         "playstation-store:EP1004-PPSA01547_00-GTAVIULTIMATE001:publisher": "38034553550ad168"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 0,
-      "bodyHash": "8475dc1a3f46270a"
+      "bodyHash": "3f2c905994689701"
     },
     "rockstar-youtube": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
-      "status": "error",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
+      "status": "ok",
       "candidates": {
         "rockstar-youtube:yt:video:qq76pQsI1iw": "3e51df6e34f80af9",
         "rockstar-youtube:yt:video:vK_IL6V17Js": "f725665df3bac974",
@@ -63,36 +63,35 @@
         "rockstar-youtube:yt:video:TIPlpDAsfWo": "c6c2f893785bbd8b",
         "rockstar-youtube:yt:video:YmzCydc4qOk": "19317e0e09c1dff5"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 68,
-      "bodyHash": "7c9293b06a428aa2",
-      "error": "fetch failed for https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A: HTTP 503 Service Unavailable"
+      "bodyHash": "5b5d477b2d5dc378"
     },
     "rockstar-site": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
       "status": "unchanged",
       "candidates": {
         "rockstar-site:page-copy": "3cd730354cfdb9a2",
         "rockstar-site:stated-dates": "d7c5e8b42ec63742"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 0,
       "bodyHash": "2f0d8cd2c5175c47"
     },
     "netflix-premiere": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
       "status": "ok",
       "candidates": {
         "netflix-premiere:listing": "a5a856b6b5417c21",
         "netflix-premiere:schedule": "4e07bf70602dbd43"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 0,
-      "bodyHash": "184ebf5931132728"
+      "bodyHash": "e6317982959705e1"
     },
     "press-coverage": {
-      "lastPolledAt": "2027-01-01T04:40:21.948Z",
-      "status": "error",
+      "lastPolledAt": "2027-01-01T14:11:27.623Z",
+      "status": "ok",
       "candidates": {
         "press-coverage:CBMitwFBVV95cUxNWGJpMXQ1WFNlU0dSVnBhS1loTTNQenA1ZmVyWWVlYkRBRk1ON2pwamd1Q2o5QndSSTctNVpEcWFoRGRoWkZqbXVzZFVSc2d2SWU0RzgteFV3Y2hVYWw2eWJKVTB4R2h6RUc4QVhybUs3MHpQNWZySHE5dHRTT2puLVVoVDV0NnNCdDAtRWlBQmRUeVVGSlM5NC1tUmlvOEFsZEdCckU5M1oxWmg4YnU4WDZPc1NMdGs": "20de6c9b623e90e6",
         "press-coverage:CBMic0FVX3lxTE9PbFQ0QjZKRzhSRWlVTDNEdzFBeWswTUNNS3ZZOGNDYmR2Rm10cEVZTDJyUTZydEFKWWJCT2JJLXNfYktLQ05RbUpnZWdETVA4WFNFZ0ZUbWlBOTJMOGNNVTBZQ29uSC1DenliaVhrcWUzM1U": "89764a079f2fd8ff",
@@ -189,10 +188,9 @@
         "press-coverage:CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93": "904f7bef1489ffff",
         "press-coverage:CBMiiAFBVV95cUxQZ1ZFcmxyVS1ZbGstLVpXZElZMExtUzZFRkF3UFdDTGZ2el80RlJkdGd1UFFJdWdONko3WTBCVFdzTFFDT0xKVm1CMnc0ZEtjOUpxbmhrZEFUX2QwaWx6SGJfU0pua0tUbWZCbUE0VkIwbzdVUEl3TXA2M1VER3M4TVBoODNyMnVK": "efa62cd3020e48ac"
       },
-      "polls": 424,
+      "polls": 425,
       "errors": 8,
-      "bodyHash": "ce05f7c4e6ea1b32",
-      "error": "fetch failed for https://news.google.com/rss/search?q=%22Grand%20Theft%20Auto%20VI%22&hl=en-US&gl=US&ceid=US:en: HTTP 503 Service Unavailable"
+      "bodyHash": "f7a124fd178e07f4"
     }
   }
 }
