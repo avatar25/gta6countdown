@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:00:25.643Z",
+  "updatedAt": "2027-01-02T04:04:43.595Z",
   "sources": {
     "manual": {
       "sourceId": "manual",
@@ -30,7 +30,7 @@
       "score": 0.9,
       "meanLeadHours": null,
       "lastApprovedAt": null,
-      "polls": 426,
+      "polls": 427,
       "errors": 0,
       "uptime": 1
     },
@@ -46,7 +46,7 @@
       "score": 0.9,
       "meanLeadHours": null,
       "lastApprovedAt": null,
-      "polls": 426,
+      "polls": 427,
       "errors": 0,
       "uptime": 1
     },
@@ -62,7 +62,7 @@
       "score": 0.77,
       "meanLeadHours": 5.1,
       "lastApprovedAt": "2026-09-24T20:56:16.199Z",
-      "polls": 426,
+      "polls": 427,
       "errors": 8,
       "uptime": 0.98
     },
@@ -78,7 +78,7 @@
       "score": 0.95,
       "meanLeadHours": null,
       "lastApprovedAt": null,
-      "polls": 426,
+      "polls": 427,
       "errors": 0,
       "uptime": 1
     },
@@ -94,7 +94,7 @@
       "score": 0.97,
       "meanLeadHours": 1.9,
       "lastApprovedAt": "2026-10-15T15:59:52.315Z",
-      "polls": 426,
+      "polls": 427,
       "errors": 68,
       "uptime": 0.84
     },
@@ -110,7 +110,7 @@
       "score": 0.9,
       "meanLeadHours": null,
       "lastApprovedAt": null,
-      "polls": 426,
+      "polls": 427,
       "errors": 0,
       "uptime": 1
     }
